@@ -25,14 +25,16 @@ sudo ./backup_semanal.sh
 ```
 
 # Estructura del proyecto
+```
 /Backups
 ├── directorio1
 ├── directorio2
 ├── directorio3
 ├── directorio4
 └── ultimo_backup.txt
+```
 
-![Estructura](Estructuracarpetas.png)
+![Estructura](imagenes/Estructuracarpetas.png)
 
 # Script utilizado
 ```
@@ -71,7 +73,7 @@ fi
 ```
 
 
-![Ejecucion](EjecucionScript.png)
+![Ejecucion](imagenes/EjecucionScript.png)
 
 # Funcionamiento del sistema
 
@@ -150,9 +152,9 @@ Este ejemplo ejecuta el script:
 - Todos los domingos
 - A las 03:00 de la madrugada
 
-![AutomatizacionCron](Cron1.png)
+![AutomatizacionCron](imagenes/Cron1.png)
 
-![AutomatizacionCron2](Cron2.png)
+![AutomatizacionCron2](imagenes/Cron2.png)
 # Pruebas realizadas
 
 Durante el desarrollo del proyecto se realizaron diferentes pruebas:
@@ -172,10 +174,12 @@ Para descomprimir una copia de seguridad:
 tar -xzf copia_2026-05-15.tar.gz
 ```
 
-![DescompresionTar](DescompresionTar.png)
+![DescompresionTar](imagenes/DescompresionTar.png)
 
 Esto permite recuperar correctamente los archivos almacenados en el backup
-![Recuperacion de Archivos](RecuperacionArchivos.png)
+
+
+![Recuperacion de Archivos](imagenes/RecuperacionArchivos.png)
 # Conclusión
 
 Con este proyecto se ha desarrollado un sistema automatizado de copias de seguridad en Linux utilizando Bash y cron.
